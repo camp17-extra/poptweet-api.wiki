@@ -31,9 +31,9 @@ $ curl -v localhost:3001/api/v1/users -d '{"user": {"email": "user1@example.com"
 </details>
 
 ## ログイン
-認証が必要なAPIを叩くには、ここで返ってくる `access_token` を `Authorization` で持ち回すようにする
-
 `curl -v localhost:3001/api/v1/login -d "email=user1@example.com&password=mypass"`
+
+レスポンスのメッセージボディにある `access_token` を `Authorization` で持ち回すと、認証が必要なAPIを叩けるようになる
 
 <details>
 
