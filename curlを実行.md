@@ -157,3 +157,33 @@ $ curl -v http://localhost:3001/api/v1/tweets -H "Content-Type: application/json
 ```
 
 </details>
+
+## tweetの詳細
+`curl -v http://localhost:3001/api/v1/tweets/1 -H "Content-Type: application/json"`
+
+<details>
+
+```
+$ curl -v http://localhost:3001/api/v1/tweets/1 -H "Content-Type: application/json"
+*   Trying ::1...
+* Connected to localhost (::1) port 3001 (#0)
+> GET /api/v1/tweets/1 HTTP/1.1
+> Host: localhost:3001
+> User-Agent: curl/7.43.0
+> Accept: */*
+> Content-Type: application/json
+>
+< HTTP/1.1 200 OK
+< Content-Type: application/json; charset=utf-8
+< ETag: W/"f39c6ff055909cbcc710ffd9fd39fd55"
+< Cache-Control: max-age=0, private, must-revalidate
+< X-Request-Id: b703b95a-e41f-4793-8569-e853b7d1d7a9
+< X-Runtime: 0.007096
+< Vary: Origin
+< Transfer-Encoding: chunked
+<
+* Connection #0 to host localhost left intact
+{"id":1,"name":"タイトル","image":"画像のURL","text":"説明文","user_id":1,"replies":[]}%
+```
+
+</details>
