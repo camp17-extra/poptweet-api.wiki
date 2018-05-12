@@ -63,3 +63,34 @@ $ curl -v localhost:3001/api/v1/login -d "email=user1@example.com&password=mypas
 ```
 
 </details>
+
+## userの詳細
+`curl -v localhost:3001/api/v1/users/1 -H "Content-type: application/json" -H "Authorization: 1:4AQJWNyNnd8LpBsaxmdU"`
+
+<details>
+
+```
+$ curl -v localhost:3001/api/v1/users/1 -H "Content-type: application/json" -H "Authorization: 1:4AQJWNyNnd8LpBsaxmdU"
+*   Trying ::1...
+* Connected to localhost (::1) port 3001 (#0)
+> GET /api/v1/users/1 HTTP/1.1
+> Host: localhost:3001
+> User-Agent: curl/7.43.0
+> Accept: */*
+> Content-type: application/json
+> Authorization: 1:4AQJWNyNnd8LpBsaxmdU
+>
+< HTTP/1.1 200 OK
+< Content-Type: application/json; charset=utf-8
+< ETag: W/"73f436dee5a93d8c5317df3ebd196ef1"
+< Cache-Control: max-age=0, private, must-revalidate
+< X-Request-Id: 7bfe2a9e-a187-458f-b70a-935188f0b696
+< X-Runtime: 0.011587
+< Vary: Origin
+< Transfer-Encoding: chunked
+<
+* Connection #0 to host localhost left intact
+{"id":1,"email":"user1@example.com","created_at":"2018-05-12T06:29:17.000Z","updated_at":"2018-05-12T06:29:17.000Z"}%
+```
+
+</details>
