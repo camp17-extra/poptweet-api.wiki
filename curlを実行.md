@@ -94,3 +94,36 @@ $ curl -v localhost:3001/api/v1/users/1 -H "Content-type: application/json" -H "
 ```
 
 </details>
+
+## tweetを作成
+`curl -v -X POST http://localhost:3001/api/v1/tweets -d '{"tweet": {"name": "タイトル", "image": "画像のURL", "text": "説明文", "user_id": 1}}' -H "Content-Type: application/json" -H "Authorization: 1:4AQJWNyNnd8LpBsaxmdU"`
+
+<details>
+
+```
+$ curl -v -X POST http://localhost:3001/api/v1/tweets -d '{"tweet": {"name": "タイトル", "image": "画像のURL", "text": "説明文", "user_id": 1}}' -H "Content-Type: application/json" -H "Authorization: 1:4AQJWNyNnd8LpBsaxmdU"
+*   Trying ::1...
+* Connected to localhost (::1) port 3001 (#0)
+> POST /api/v1/tweets HTTP/1.1
+> Host: localhost:3001
+> User-Agent: curl/7.43.0
+> Accept: */*
+> Content-Type: application/json
+> Authorization: 1:4AQJWNyNnd8LpBsaxmdU
+> Content-Length: 95
+>
+* upload completely sent off: 95 out of 95 bytes
+< HTTP/1.1 200 OK
+< Content-Type: application/json; charset=utf-8
+< ETag: W/"f39c6ff055909cbcc710ffd9fd39fd55"
+< Cache-Control: max-age=0, private, must-revalidate
+< X-Request-Id: c5a6c284-4a91-4f19-b0eb-692f18b8e3de
+< X-Runtime: 0.105468
+< Vary: Origin
+< Transfer-Encoding: chunked
+<
+* Connection #0 to host localhost left intact
+{"id":1,"name":"タイトル","image":"画像のURL","text":"説明文","user_id":1,"replies":[]}%
+```
+
+</details>
